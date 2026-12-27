@@ -1,0 +1,15 @@
+[Desktop Entry]
+Name=Qutaq Shortcuts
+Name[ru]=Qutaq Shortcuts
+Name[uk]=Qutaq Shortcuts
+
+Comment=Configure keyboard shortcuts
+Comment[ru]=Настройка сочетаний клавиш
+Comment[uk]=Налаштування комбінацій клавіш
+
+Exec=qutaq-shortcuts
+Icon=preferences-desktop-keyboard
+Terminal=false
+Type=Application
+Categories=Settings;DesktopSettings;
+StartupNotify=true

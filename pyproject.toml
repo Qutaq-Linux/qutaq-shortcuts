@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qutaq-shortcuts"
+version = "1.0.0"
+description = "Keyboard shortcut manager for Qutaq Desktop"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "PyQt6",
+]
+
+[project.scripts]
+qutaq-shortcuts = "shortcuts:main"
+
+[tool.setuptools]
+py-modules = ["shortcuts"]
+
+[tool.setuptools.data-files]
+"share/qutaq-shortcuts/translations" = [
+    "translations/shortcuts_en.qm",
+    "translations/shortcuts_ru.qm",
+    "translations/shortcuts_uk.qm",
+]
+"share/applications" = [
+    "qutaq-shortcuts.desktop",
+]
